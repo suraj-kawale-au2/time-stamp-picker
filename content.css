@@ -1,0 +1,96 @@
+#__tsp_popup__.tsp-popup {
+  position: absolute;
+  z-index: 2147483647;
+  min-width: 280px;
+  max-width: 380px;
+  padding: 10px 12px;
+  background: #1f2330;
+  color: #f3f4f6;
+  border: 1px solid #3a3f50;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font: 12px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  text-align: left;
+  pointer-events: auto;
+  user-select: text;
+}
+
+#__tsp_popup__ .tsp-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 4px 0;
+}
+
+#__tsp_popup__ .tsp-header {
+  margin: 0 0 6px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #2c3142;
+  justify-content: space-between;
+}
+
+#__tsp_popup__ .tsp-label {
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #9aa3b2;
+}
+
+#__tsp_popup__ .tsp-close {
+  background: transparent;
+  color: #9aa3b2;
+  border: none;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+#__tsp_popup__ .tsp-close:hover {
+  color: #fff;
+}
+
+#__tsp_popup__ .tsp-key {
+  flex: 0 0 56px;
+  color: #9aa3b2;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+#__tsp_popup__ .tsp-val {
+  flex: 1 1 auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  word-break: break-all;
+}
+
+#__tsp_popup__ .tsp-primary {
+  color: #fff;
+  font-weight: 600;
+}
+
+#__tsp_popup__ .tsp-actions {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #2c3142;
+  gap: 6px;
+}
+
+#__tsp_popup__ .tsp-copy {
+  flex: 1 1 auto;
+  background: #2c3142;
+  color: #f3f4f6;
+  border: 1px solid #3a3f50;
+  border-radius: 5px;
+  padding: 5px 8px;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+#__tsp_popup__ .tsp-copy:hover {
+  background: #353b4f;
+}
+#__tsp_popup__ .tsp-copy:active {
+  background: #404659;
+}
